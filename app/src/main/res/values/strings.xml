@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">InsuranceAppVersion1</string>
+    <string name="enter_user">Enter Username</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="enter_confirm_password">Confirm Password</string>
+    <string name="signup">SIGN UP</string>
+    <string name="date_of_birth">Date Of Birth</string>
+    <string name="enter_last_four_digits">Enter Last Four Digits (Social Security)</string>
+    <string name="login">LOGIN</string>
+    <string name="text_reset">Reset Password</string>
+    <string name="donthave_account">Don\'t have an account?</string>
+    <string name="signupAccount">Sign Up Account!</string>
+    <string name="please_wait">Loading ...</string>
+    <string name="check_internet_connection">Check Internet Connection</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="reset_pass_instructions">Reset Password Instructions has been seen on email: %1$s</string>
+</resources>
